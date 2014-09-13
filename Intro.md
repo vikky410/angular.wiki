@@ -32,7 +32,5 @@
 		Controllers: 
 	</li>
 </ul>
-
 <hr>
-
-Sample template for two way  data binding
+<a href="https://github.com/vikky410/angular/blob/master/angular.html">Sample: data binding</a>
